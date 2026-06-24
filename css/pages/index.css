@@ -232,9 +232,11 @@ h1, ._h1{
 /* banner swiper  */
 .banner-swiper{
   overflow: hidden;
+  padding-top: 37px;
 }
 .banner-swiper .swiper._swiper{
   padding-bottom: 88px;
+  overflow: visible;
 }
 .banner-swiper .swiper-pagination{
   bottom: 34px;
@@ -259,41 +261,54 @@ h1, ._h1{
 .banner-swiper__arrows .swiper-button-next{
   right: 0;
 }
-
+@media (max-width: 991px) {
+  .banner-swiper{
+    padding-top: 20px;
+  }
+}
 /* banner swiper 1 */
-.banner-swiper1__wrap ._swiper{
-    overflow: visible;
+.banner-wrap1{
+  margin-top: -37px;
+}
+.banner-wrap1 .banner-img{
+  top: -37px;
+}
+@media (max-width: 991px) {
+  .banner-wrap1{
+    margin-top: -20px;
+  }
+  .banner-wrap1 .banner-img{
+    top: -20px;
+  }
 }
 /* banner swiper 2 */
-.banner-swiper2__wrap{
-  margin-top: 37px;
-}
-.banner-swiper2__wrap .banner-wrap{
+.banner-wrap2{
+  position: relative;
   background-repeat: repeat;
 }
-.banner-swiper2__wrap .banner-info{
+.banner-wrap2 .banner-info{
   padding: 40px 38px;
   max-width: 600px;
 }
-.banner-swiper2__wrap h1,
-.banner-swiper2__wrap ._h1{
+.banner-wrap2 h1,
+.banner-wrap2 ._h1{
   font-size: 48px;
 }
-.banner-swiper2__wrap h1 span,
-.banner-swiper2__wrap ._h1 span{
+.banner-wrap2 h1 span,
+.banner-wrap2 ._h1 span{
   font-size: 52px;
 }
-.banner-swiper2__wrap .banner-img{
+.banner-wrap2 .banner-img{
   width: 56%;
   right: 10px;
   height: calc(100% - 20px);
   top: 10px;
   clip-path: polygon(13% 0, 100% 0%, 100% 100%, 13% 100%, 0% 49.5%);
 }
-.banner-swiper2__wrap .banner-img img{
+.banner-wrap2 .banner-img img{
   object-position: right center;
 }
-.banner-swiper2__wrap .banner-img::after{
+.banner-wrap2 .banner-img::after{
   content: "";
   position: absolute;
   top: 0;
@@ -306,14 +321,14 @@ h1, ._h1{
   background-image: url(../../img/banner-bg-decor.png);
   background-size: 100% 100%;
 }
-.banner-swiper2__wrap .banner-info__items{
+.banner-wrap2 .banner-info__items{
   display: flex;
   max-width: 371px;
   width: 100%;
   flex-wrap: wrap;
   gap: 16px 8px;
 }
-.banner-swiper2__wrap .banner-info__item{
+.banner-wrap2 .banner-info__item{
   display: inline-block;
   text-align: center;
   border-radius: 16px;
@@ -321,12 +336,12 @@ h1, ._h1{
   padding: 16px 24px;
   border: solid 1px rgba(34, 34, 34, 0.15);
 }
-.banner-swiper2__wrap .banner-info__wrap{
+.banner-wrap2 .banner-info__wrap{
   padding: 0;
   position: relative;
   overflow: hidden;
 }
-.banner-swiper2__wrap .banner-info__partner{
+.banner-wrap2 .banner-info__partner{
   background-color: var(--piruz);
   color: #fff;
   position: relative;
@@ -341,10 +356,10 @@ h1, ._h1{
   border-bottom-right-radius: 50px;
   margin-left: -38px;
 }
-.banner-swiper2__wrap .banner-info__partner ._bold{
+.banner-wrap2 .banner-info__partner ._bold{
   font-size: 16px;
 }
-.banner-swiper2__wrap .banner-info__partner::after{
+.banner-wrap2 .banner-info__partner::after{
   content: "";
   position: absolute;
   top: 2px;
@@ -355,7 +370,7 @@ h1, ._h1{
   border-top-right-radius: 50px;
   border-bottom-right-radius: 50px;
 }
-.banner-swiper2__wrap .banner-info__decor{
+.banner-wrap2 .banner-info__decor{
   position: absolute;
   bottom: -13%;
   max-width: 169px;
@@ -364,66 +379,66 @@ h1, ._h1{
   margin: auto;
 }
 @media (max-width: 1380px) {
-  .banner-swiper2__wrap .banner-img {
+  .banner-wrap2 .banner-img {
     width: 41.6%;
   }
-  .banner-swiper2__wrap .banner-info__decor{
+  .banner-wrap2 .banner-info__decor{
     max-width: 106px;
     bottom: -8%;
     left: -4%;
   }
 }
 @media (max-width: 1199px) {
-  .banner-swiper2__wrap .banner-info{
+  .banner-wrap2 .banner-info{
     padding: 32px 24px;
   }
-  .banner-swiper2__wrap h1, .banner-swiper2__wrap ._h1{
+  .banner-wrap2 h1, .banner-wrap2 ._h1{
     font-size: 40px;
   }
-  .banner-swiper2__wrap h1 span, .banner-swiper2__wrap ._h1 span{
+  .banner-wrap2 h1 span, .banner-wrap2 ._h1 span{
     font-size: 48px;
   }
-  .banner-swiper2__wrap .banner-info__partner{
+  .banner-wrap2 .banner-info__partner{
     margin-left: -24px;
     padding-left: 24px;
   }
 }
 @media (max-width: 991px) {
-  .banner-swiper2__wrap h1 span, .banner-swiper2__wrap ._h1 span {
+  .banner-wrap2 h1 span, .banner-wrap2 ._h1 span {
       font-size: 40px;
   }
-  .banner-swiper2__wrap h1, .banner-swiper2__wrap ._h1 {
+  .banner-wrap2 h1, .banner-wrap2 ._h1 {
       font-size: 28px;
   }
-  .banner-swiper2__wrap .banner-info{
+  .banner-wrap2 .banner-info{
     padding: 20px;
     max-width: 100%;
   }
-  .banner-swiper2__wrap .banner-info__items{
+  .banner-wrap2 .banner-info__items{
     max-width: 100%;
     gap: 16px;
   }
-  .banner-swiper2__wrap .banner-info__item{
+  .banner-wrap2 .banner-info__item{
     width: 100%;
   }
-  .banner-swiper2__wrap .banner-info__partner ._bold{
+  .banner-wrap2 .banner-info__partner ._bold{
     font-size: 18px;
   }
-   .banner-swiper2__wrap .banner-info__partner{
+  .banner-wrap2 .banner-info__partner{
     margin-left: -20px;
     padding-left: 20px;
     margin-top: 32px;
   }
-  .banner-swiper2__wrap .banner-info__wrap{
+  .banner-wrap2 .banner-info__wrap{
     overflow: visible;
   }
-  .banner-swiper2__wrap .banner-info__decor{
+  .banner-wrap2 .banner-info__decor{
     left: auto;
     right: 0;
     bottom: -60px;
     right: -32px;
   }
-  .banner-swiper2__wrap .banner-img{
+  .banner-wrap2 .banner-img{
     width: 100%;
     right: 0;
     top: 0;
@@ -431,7 +446,7 @@ h1, ._h1{
     height: 100%;
     clip-path: polygon(50% 0, 100% 13%, 100% 100%, 0 100%, 0 13%);
   }
-  .banner-swiper2__wrap .banner-img::after{
+  .banner-wrap2 .banner-img::after{
     right: 0;
     left: 0;
     margin: auto;
@@ -440,30 +455,28 @@ h1, ._h1{
 }
 
 /* banner swiper 3 */
-.banner-swiper3__wrap{
-  margin-top: 37px;
-}
-.banner-swiper3__wrap .banner-wrap{
+.banner-wrap3{
   background-repeat: repeat;
   overflow: hidden;
+  position: relative;
   min-height: 492px;
-      display: flex;
-    flex-wrap: wrap;
-    width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
   padding: 10px;
 }
-.banner-swiper3__wrap .banner-info{
+.banner-wrap3 .banner-info{
   padding: 40px 38px;
   max-width: 680px;
 }
-.banner-swiper3__wrap h1,
-.banner-swiper3__wrap ._h1{
+.banner-wrap3 h1,
+.banner-wrap3 ._h1{
   font-size: 52px;
   font-weight: 800;
   line-height: 110%;
 }
-.banner-swiper3__wrap h1 span,
-.banner-swiper3__wrap ._h1 span{
+.banner-wrap3 h1 span,
+.banner-wrap3 ._h1 span{
   background-image: linear-gradient(99.86deg, #E14FAD -30.51%, #F9D423 131.09%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -476,8 +489,8 @@ h1, ._h1{
   padding-bottom: 1px;
   position: relative;
 }
-.banner-swiper3__wrap h1 span::after,
-.banner-swiper3__wrap ._h1 span::after{
+.banner-wrap3 h1 span::after,
+.banner-wrap3 ._h1 span::after{
   content: "";
   position: absolute;
   top: 0;
@@ -511,19 +524,19 @@ h1, ._h1{
   width: 50px;
   height: 50px;
 }
-.banner-swiper3__wrap .banner-img{
+.banner-wrap3 .banner-img{
   width: 709px;
   height: 100%;
   clip-path: circle(72% at 80% 47%);
 }
-.banner-swiper3__wrap .banner-info__items{
+.banner-wrap3 .banner-info__items{
   display: flex;
   width: 100%;
   gap: 16px 20px;
   font-size: 14px;
   padding-top: 27px;
 }
-.banner-swiper3__wrap .banner-info__item{
+.banner-wrap3 .banner-info__item{
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -547,26 +560,26 @@ h1, ._h1{
   align-items: center;
   justify-content: center;
 }
-.banner-swiper3__wrap .banner-info__wrap{
+.banner-wrap3 .banner-info__wrap{
   padding: 0;
   width: 100%;
   position: relative;
   background-image: url(../../img/banner-info-wrap-bg.webp);
   background-size: 100% 100%;
 }
-.banner-swiper3__wrap .banner-info__wrap .banner-info__dec{
+.banner-wrap3 .banner-info__wrap .banner-info__dec{
    transform: scale(0);
     transition: transform 800ms ease;
     will-change: transform;
     backface-visibility: hidden;
 }
-.banner-swiper3__wrap .banner-info__wrap.watched .banner-info__dec{
+.banner-wrap3 .banner-info__wrap.watched .banner-info__dec{
     animation-name: bounceScale;
     animation-duration: 1000ms;
     animation-fill-mode: forwards;
     animation-timing-function: ease;
 }
-.banner-swiper3__wrap .banner-info__decor{
+.banner-wrap3 .banner-info__decor{
   position: absolute;
   bottom: 100px;
   max-width: 217px;
@@ -574,7 +587,7 @@ h1, ._h1{
   right: 0;
   margin: auto;
 }
-.banner-swiper3__wrap .banner-info__decor2{
+.banner-wrap3 .banner-info__decor2{
   position: absolute;
   bottom: 100px;
   max-width: 186px;
@@ -582,7 +595,7 @@ h1, ._h1{
   bottom: -55px;
   z-index: 2;
 }
-.banner-swiper3__wrap .banner-info__decor3{
+.banner-wrap3 .banner-info__decor3{
   position: absolute;
   bottom: 100px;
   max-width: 151px;
@@ -590,7 +603,7 @@ h1, ._h1{
   bottom: -15px;
   z-index: 2;
 }
-.banner-swiper3__wrap .banner-info__decor4{
+.banner-wrap3 .banner-info__decor4{
   position: absolute;
   bottom: 100px;
   max-width: 178px;
@@ -599,38 +612,38 @@ h1, ._h1{
   z-index: 2;
 }
 @media (max-width: 1380px) {
-  .banner-swiper3__wrap .banner-img {
+  .banner-wrap3 .banner-img {
     width: 632px;
     clip-path: circle(62% at 80% 47%);
   }
-  .banner-swiper3__wrap .banner-info__decor{
+  .banner-wrap3 .banner-info__decor{
     max-width: 134px;
     left: 0;
   }
-   .banner-swiper3__wrap .banner-info__decor3{
+   .banner-wrap3 .banner-info__decor3{
     max-width: 97px;
   }
-  .banner-swiper3__wrap .banner-info__decor4{
+  .banner-wrap3 .banner-info__decor4{
     max-width: 123px;
   }
 }
 @media (max-width: 1199px) {
-  .banner-swiper3__wrap .banner-info{
+  .banner-wrap3 .banner-info{
     padding: 32px 24px;
   }
-  .banner-swiper3__wrap h1, .banner-swiper3__wrap ._h1{
+  .banner-wrap3 h1, .banner-wrap3 ._h1{
     font-size: 48px;
   }
   .banner-info__tip{
     font-size: 16px;
   }
-  .banner-swiper3__wrap .banner-img {
+  .banner-wrap3 .banner-img {
     width: 416px;
   }
  
 }
 @media (max-width: 991px) {
-  .banner-swiper3__wrap .banner-img{
+  .banner-wrap3 .banner-img{
     clip-path: circle(50% at 67% 50%);
     margin-left: auto;
           right: -79px;
@@ -639,33 +652,33 @@ h1, ._h1{
     position: absolute;
     top: auto;
   }
-  .banner-swiper3__wrap h1, .banner-swiper3__wrap ._h1{
+  .banner-wrap3 h1, .banner-wrap3 ._h1{
     font-size: 40px;
     font-weight: 700;
   }
-  .banner-swiper3__wrap h1 span, .banner-swiper3__wrap ._h1 span{
+  .banner-wrap3 h1 span, .banner-wrap3 ._h1 span{
     font-weight: 800;
   }
-  .banner-swiper3__wrap .banner-info{
+  .banner-wrap3 .banner-info{
     padding: 20px;
     max-width: 100%;
   }
-  .banner-swiper3__wrap .banner-info__wrap{
+  .banner-wrap3 .banner-info__wrap{
     overflow: visible;
     padding-bottom: 150px;
     background-image: url(../../img/banner-info-wrap-bg-mob.webp);
   }
- .banner-swiper3__wrap .banner-info__decor2,
- .banner-swiper3__wrap .banner-info__decor3{
+ .banner-wrap3 .banner-info__decor2,
+ .banner-wrap3 .banner-info__decor3{
     display: none;
   }
-  .banner-swiper3__wrap .banner-info__decor4{
+  .banner-wrap3 .banner-info__decor4{
     right: auto;
     left: -64px;
     transform: scaleX(-100%) !important;
     bottom: -10px;
   }
-  .banner-swiper3__wrap .banner-info__decor{
+  .banner-wrap3 .banner-info__decor{
     right: auto;
     left: -40px;
     bottom: 0;
@@ -673,11 +686,11 @@ h1, ._h1{
   .banner-info__tip{
     padding-top: 0;
   }
-  .banner-swiper3__wrap .banner-info__items{
+  .banner-wrap3 .banner-info__items{
     flex-wrap: wrap;
     padding-top: 0;
   }
-  .banner-swiper3__wrap .banner-info__item{
+  .banner-wrap3 .banner-info__item{
     max-width: 100%;
   }
 }
